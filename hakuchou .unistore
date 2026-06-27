@@ -1,0 +1,55 @@
+{
+	"storeInfo": {
+		"title": "Hakuchou Store",
+		"author": "nico",
+		"description": "白鳥の天使 - guerra de tinta na ilha nevada",
+		"url": "https://raw.githubusercontent.com/nicooisme/3ds-gamezin/main/hakuchou.unistore",
+		"file": "hakuchou.unistore",
+		"version": 3,
+		"revision": 1
+	},
+	"storeContent": [
+		{
+			"info": {
+				"title": "白鳥の天使",
+				"author": "nico",
+				"category": ["game"],
+				"console": ["3DS"],
+				"description": "Guerra de tinta estilo Splatoon na ilha nevada. Heaven x Hell, anjos alados aliados e mural online.",
+				"version": "1.0",
+				"fallback_color": "#ec90c4"
+			},
+			"Instalar (.cia)": [
+				{
+					"type": "deleteFile",
+					"file": "/CIAs/hakuchou.cia",
+					"message": "Limpando versao antiga..."
+				},
+				{
+					"type": "downloadFile",
+					"file": "https://github.com/nicooisme/3ds-gamezin/releases/latest/download/hakuchou.cia",
+					"output": "/CIAs/hakuchou.cia",
+					"message": "Baixando 白鳥の天使..."
+				},
+				{
+					"type": "installCia",
+					"file": "/CIAs/hakuchou.cia",
+					"message": "Instalando..."
+				},
+				{
+					"type": "deleteFile",
+					"file": "/CIAs/hakuchou.cia",
+					"message": "Finalizando..."
+				}
+			],
+			"Instalar (.3dsx)": [
+				{
+					"type": "downloadFile",
+					"file": "https://github.com/nicooisme/3ds-gamezin/releases/latest/download/hakuchou.3dsx",
+					"output": "/3ds/hakuchou/hakuchou.3dsx",
+					"message": "Baixando 白鳥の天使 (3dsx)..."
+				}
+			]
+		}
+	]
+}
